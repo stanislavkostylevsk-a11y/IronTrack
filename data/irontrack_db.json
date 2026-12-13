@@ -1,0 +1,572 @@
+{
+  "users": {
+    "1794336636021-vmrj5ew": {
+      "userId": "1794336636021-vmrj5ew",
+      "syncCode": "IT-2737",
+      "updatedAt": 1794386352178,
+      "userProfile": {
+        "id": "1794336636021-vmrj5ew",
+        "name": "Атлет",
+        "bodyWeightKg": 0,
+        "barbellWeightKg": 0,
+        "restDurationSeconds": 90,
+        "soundEnabled": true,
+        "syncCode": "IT-2737",
+        "oneRepMaxes": {
+          "Жим штанги лежа": 0,
+          "Приседания гаак": 0,
+          "Становая тяга": 0,
+          "Румынская тяга": 0,
+          "Жим платформы": 0,
+          "Жим в хаммере вверх": 0
+        },
+        "lastActive": 1794386352178
+      },
+      "workouts": [],
+      "routines": [
+        {
+          "id": "w1-d1",
+          "week": 1,
+          "day": 1,
+          "dayTitle": "1 Неделя — День 1 (Ноги / Грудь / Руки)",
+          "exercises": [
+            {
+              "id": "e1",
+              "name": "Приседания гаак",
+              "muscleGroup": "Ноги",
+              "defaultSets": 3,
+              "defaultReps": 12,
+              "targetPercent": "60-65%"
+            },
+            {
+              "id": "e2",
+              "name": "Жим штанги лежа",
+              "muscleGroup": "Грудь",
+              "defaultSets": 5,
+              "defaultReps": 6,
+              "targetPercent": "75-80%"
+            },
+            {
+              "id": "e3",
+              "name": "Разведения гантелей лежа (бабочка)",
+              "muscleGroup": "Грудь",
+              "defaultSets": 3,
+              "defaultReps": 12
+            },
+            {
+              "id": "e4",
+              "name": "Подъем штанги на бицепс",
+              "muscleGroup": "Бицепс",
+              "defaultSets": 4,
+              "defaultReps": 8
+            },
+            {
+              "id": "e5",
+              "name": "Скручивания на пресс",
+              "muscleGroup": "Пресс",
+              "defaultSets": 2,
+              "defaultReps": 50
+            }
+          ]
+        },
+        {
+          "id": "w1-d2",
+          "week": 1,
+          "day": 2,
+          "dayTitle": "1 Неделя — День 2 (Тяга / Плечи / Брусья)",
+          "exercises": [
+            {
+              "id": "e6",
+              "name": "Румынская тяга",
+              "muscleGroup": "Спина",
+              "defaultSets": 5,
+              "defaultReps": 10,
+              "targetPercent": "75-80%"
+            },
+            {
+              "id": "e7",
+              "name": "Жим в хаммере вверх",
+              "muscleGroup": "Плечи",
+              "defaultSets": 3,
+              "defaultReps": 12,
+              "targetPercent": "60-65%"
+            },
+            {
+              "id": "e8",
+              "name": "Отжимания от брусьев (с отягощением)",
+              "muscleGroup": "Трицепс",
+              "defaultSets": 4,
+              "defaultReps": 8
+            },
+            {
+              "id": "e9",
+              "name": "Подъем гантелей на бицепс стоя",
+              "muscleGroup": "Бицепс",
+              "defaultSets": 3,
+              "defaultReps": 12
+            },
+            {
+              "id": "e10",
+              "name": "Подъем ног согнутых в коленях на пресс",
+              "muscleGroup": "Пресс",
+              "defaultSets": 4,
+              "defaultReps": 15
+            }
+          ]
+        },
+        {
+          "id": "w1-d3",
+          "week": 1,
+          "day": 3,
+          "dayTitle": "1 Неделя — День 3 (Платформа / Силовой жим / Спина)",
+          "exercises": [
+            {
+              "id": "e11",
+              "name": "Жим платформы",
+              "muscleGroup": "Ноги",
+              "defaultSets": 4,
+              "defaultReps": 8,
+              "targetPercent": "70-75%"
+            },
+            {
+              "id": "e12",
+              "name": "Жим штанги лежа",
+              "muscleGroup": "Грудь",
+              "defaultSets": 4,
+              "defaultReps": 4,
+              "targetPercent": "80-85%"
+            },
+            {
+              "id": "e13",
+              "name": "Тяга вертикального блока",
+              "muscleGroup": "Спина",
+              "defaultSets": 4,
+              "defaultReps": 8
+            },
+            {
+              "id": "e14",
+              "name": "Жим Арнольда",
+              "muscleGroup": "Плечи",
+              "defaultSets": 4,
+              "defaultReps": 8
+            },
+            {
+              "id": "e15",
+              "name": "Скручивания на пресс",
+              "muscleGroup": "Пресс",
+              "defaultSets": 2,
+              "defaultReps": 50
+            }
+          ]
+        },
+        {
+          "id": "w2-d1",
+          "week": 2,
+          "day": 1,
+          "dayTitle": "2 Неделя — День 1 (Спина / Ноги / Шраги)",
+          "exercises": [
+            {
+              "id": "e16",
+              "name": "Гиперэкстензия",
+              "muscleGroup": "Спина",
+              "defaultSets": 3,
+              "defaultReps": 12
+            },
+            {
+              "id": "e17",
+              "name": "Жим ногами на бицепс",
+              "muscleGroup": "Ноги",
+              "defaultSets": 3,
+              "defaultReps": 12,
+              "targetPercent": "60-65%"
+            },
+            {
+              "id": "e18",
+              "name": "Жим в хаммере вниз",
+              "muscleGroup": "Грудь",
+              "defaultSets": 4,
+              "defaultReps": 8,
+              "targetPercent": "70-75%"
+            },
+            {
+              "id": "e19",
+              "name": "Шраги со штангой",
+              "muscleGroup": "Трапеции",
+              "defaultSets": 4,
+              "defaultReps": 15
+            },
+            {
+              "id": "e20",
+              "name": "Тяга вертикального блока на бицепс",
+              "muscleGroup": "Бицепс",
+              "defaultSets": 5,
+              "defaultReps": 10
+            }
+          ]
+        },
+        {
+          "id": "w2-d2",
+          "week": 2,
+          "day": 2,
+          "dayTitle": "2 Неделя — День 2 (Кубковые приседания / Жим лежа / Плечи)",
+          "exercises": [
+            {
+              "id": "e21",
+              "name": "Приседания кубковые",
+              "muscleGroup": "Ноги",
+              "defaultSets": 4,
+              "defaultReps": 20
+            },
+            {
+              "id": "e22",
+              "name": "Жим штанги лежа",
+              "muscleGroup": "Грудь",
+              "defaultSets": 5,
+              "defaultReps": 6,
+              "targetPercent": "75-80%"
+            },
+            {
+              "id": "e23",
+              "name": "Жим штанги стоя",
+              "muscleGroup": "Плечи",
+              "defaultSets": 4,
+              "defaultReps": 8
+            },
+            {
+              "id": "e24",
+              "name": "Жим к низу в блочном тренажере",
+              "muscleGroup": "Трицепс",
+              "defaultSets": 3,
+              "defaultReps": 12
+            },
+            {
+              "id": "e25",
+              "name": "Подъем прямых ног на пресс",
+              "muscleGroup": "Пресс",
+              "defaultSets": 4,
+              "defaultReps": 12
+            }
+          ]
+        },
+        {
+          "id": "w2-d3",
+          "week": 2,
+          "day": 3,
+          "dayTitle": "2 Неделя — День 3 (Становая тяга / Хаммер / Спина)",
+          "exercises": [
+            {
+              "id": "e26",
+              "name": "Становая тяга",
+              "muscleGroup": "Спина",
+              "defaultSets": 5,
+              "defaultReps": 6,
+              "targetPercent": "75-80%"
+            },
+            {
+              "id": "e27",
+              "name": "Жим в хаммере вверх",
+              "muscleGroup": "Плечи",
+              "defaultSets": 3,
+              "defaultReps": 12,
+              "targetPercent": "60-65%"
+            },
+            {
+              "id": "e28",
+              "name": "Тяга вертикального блока (на широчайшие)",
+              "muscleGroup": "Спина",
+              "defaultSets": 3,
+              "defaultReps": 12
+            },
+            {
+              "id": "e29",
+              "name": "Подъем штанги на бицепс стоя",
+              "muscleGroup": "Бицепс",
+              "defaultSets": 3,
+              "defaultReps": 12
+            },
+            {
+              "id": "e30",
+              "name": "Скручивания на пресс",
+              "muscleGroup": "Пресс",
+              "defaultSets": 2,
+              "defaultReps": 50
+            }
+          ]
+        },
+        {
+          "id": "w3-d1",
+          "week": 3,
+          "day": 1,
+          "dayTitle": "3 Неделя — День 1 (Гаак 70-75% / Узкий жим / Разведения)",
+          "exercises": [
+            {
+              "id": "e31",
+              "name": "Приседания гаак",
+              "muscleGroup": "Ноги",
+              "defaultSets": 4,
+              "defaultReps": 8,
+              "targetPercent": "70-75%"
+            },
+            {
+              "id": "e32",
+              "name": "Жим штанги лежа узким хватом",
+              "muscleGroup": "Трицепс",
+              "defaultSets": 4,
+              "defaultReps": 8,
+              "targetPercent": "70-75%"
+            },
+            {
+              "id": "e33",
+              "name": "Жим гантелей стоя",
+              "muscleGroup": "Плечи",
+              "defaultSets": 3,
+              "defaultReps": 12
+            },
+            {
+              "id": "e34",
+              "name": "Разведение рук с гантелями стоя",
+              "muscleGroup": "Плечи",
+              "defaultSets": 4,
+              "defaultReps": 8
+            },
+            {
+              "id": "e35",
+              "name": "Подъемы согнутых ног в висе (коленей)",
+              "muscleGroup": "Пресс",
+              "defaultSets": 4,
+              "defaultReps": 15
+            }
+          ]
+        },
+        {
+          "id": "w3-d2",
+          "week": 3,
+          "day": 2,
+          "dayTitle": "3 Неделя — День 2 (Румынская тяга / Французский жим / Скотт)",
+          "exercises": [
+            {
+              "id": "e36",
+              "name": "Румынская тяга",
+              "muscleGroup": "Спина",
+              "defaultSets": 5,
+              "defaultReps": 10,
+              "targetPercent": "75-80%"
+            },
+            {
+              "id": "e37",
+              "name": "Жим в хаммере вниз",
+              "muscleGroup": "Грудь",
+              "defaultSets": 3,
+              "defaultReps": 12,
+              "targetPercent": "60-65%"
+            },
+            {
+              "id": "e38",
+              "name": "Французский жим штанги стоя",
+              "muscleGroup": "Трицепс",
+              "defaultSets": 4,
+              "defaultReps": 8
+            },
+            {
+              "id": "e39",
+              "name": "Подъем гантелей на бицепс в скамье Скотта",
+              "muscleGroup": "Бицепс",
+              "defaultSets": 4,
+              "defaultReps": 8
+            },
+            {
+              "id": "e40",
+              "name": "Скручивания на пресс",
+              "muscleGroup": "Пресс",
+              "defaultSets": 2,
+              "defaultReps": 50
+            }
+          ]
+        },
+        {
+          "id": "w3-d3",
+          "week": 3,
+          "day": 3,
+          "dayTitle": "3 Неделя — День 3 (Платформа / Жим 5х6 / Подтягивания)",
+          "exercises": [
+            {
+              "id": "e41",
+              "name": "Жим платформы",
+              "muscleGroup": "Ноги",
+              "defaultSets": 4,
+              "defaultReps": 8,
+              "targetPercent": "70-75%"
+            },
+            {
+              "id": "e42",
+              "name": "Жим штанги лежа",
+              "muscleGroup": "Грудь",
+              "defaultSets": 5,
+              "defaultReps": 6,
+              "targetPercent": "75-80%"
+            },
+            {
+              "id": "e43",
+              "name": "Отжимания от брусьев",
+              "muscleGroup": "Трицепс",
+              "defaultSets": 4,
+              "defaultReps": 8
+            },
+            {
+              "id": "e44",
+              "name": "Подтягивания на перекладине (с отягощением)",
+              "muscleGroup": "Спина",
+              "defaultSets": 4,
+              "defaultReps": 8
+            },
+            {
+              "id": "e45",
+              "name": "Подъем ног согнутых в коленях в висе на перекладине",
+              "muscleGroup": "Пресс",
+              "defaultSets": 4,
+              "defaultReps": 12
+            }
+          ]
+        },
+        {
+          "id": "w4-d1",
+          "week": 4,
+          "day": 1,
+          "dayTitle": "4 Неделя — День 1 (Становая тяга 4х8 / Хаммер / Жим гантелей)",
+          "exercises": [
+            {
+              "id": "e46",
+              "name": "Становая тяга",
+              "muscleGroup": "Спина",
+              "defaultSets": 4,
+              "defaultReps": 8,
+              "targetPercent": "70-75%"
+            },
+            {
+              "id": "e47",
+              "name": "Жим в хаммере вверх",
+              "muscleGroup": "Плечи",
+              "defaultSets": 3,
+              "defaultReps": 12,
+              "targetPercent": "60-65%"
+            },
+            {
+              "id": "e48",
+              "name": "Жим гантелей лежа",
+              "muscleGroup": "Грудь",
+              "defaultSets": 4,
+              "defaultReps": 8
+            },
+            {
+              "id": "e49",
+              "name": "Подъем гантелей на бицепс стоя",
+              "muscleGroup": "Бицепс",
+              "defaultSets": 4,
+              "defaultReps": 12
+            },
+            {
+              "id": "e50",
+              "name": "Скручивания на пресс",
+              "muscleGroup": "Пресс",
+              "defaultSets": 2,
+              "defaultReps": 50
+            }
+          ]
+        },
+        {
+          "id": "w4-d2",
+          "week": 4,
+          "day": 2,
+          "dayTitle": "4 Неделя — День 2 (Кубковые приседания / Тяжелый жим 80-85%)",
+          "exercises": [
+            {
+              "id": "e51",
+              "name": "Приседания кубковые",
+              "muscleGroup": "Ноги",
+              "defaultSets": 4,
+              "defaultReps": 20
+            },
+            {
+              "id": "e52",
+              "name": "Жим штанги лежа",
+              "muscleGroup": "Грудь",
+              "defaultSets": 4,
+              "defaultReps": 4,
+              "targetPercent": "80-85%"
+            },
+            {
+              "id": "e53",
+              "name": "Отжимание от брусьев",
+              "muscleGroup": "Трицепс",
+              "defaultSets": 4,
+              "defaultReps": 8
+            },
+            {
+              "id": "e54",
+              "name": "Подтягивание на перекладине (с отягощением)",
+              "muscleGroup": "Спина",
+              "defaultSets": 5,
+              "defaultReps": 6
+            },
+            {
+              "id": "e55",
+              "name": "Подъем прямых ног в висе на перекладине",
+              "muscleGroup": "Пресс",
+              "defaultSets": 4,
+              "defaultReps": 12
+            }
+          ]
+        },
+        {
+          "id": "w4-d3",
+          "week": 4,
+          "day": 3,
+          "dayTitle": "4 Неделя — День 3 (Финал цикла: Гиперэкстензия / Узкий жим / Махи)",
+          "exercises": [
+            {
+              "id": "e56",
+              "name": "Гиперэкстензия",
+              "muscleGroup": "Спина",
+              "defaultSets": 3,
+              "defaultReps": 12
+            },
+            {
+              "id": "e57",
+              "name": "Жим штанги лежа узким хватом",
+              "muscleGroup": "Трицепс",
+              "defaultSets": 4,
+              "defaultReps": 8,
+              "targetPercent": "70-75%"
+            },
+            {
+              "id": "e58",
+              "name": "Подъем гантелей через стороны",
+              "muscleGroup": "Плечи",
+              "defaultSets": 4,
+              "defaultReps": 8
+            },
+            {
+              "id": "e59",
+              "name": "Подъем штанги на бицепс стоя",
+              "muscleGroup": "Бицепс",
+              "defaultSets": 3,
+              "defaultReps": 12
+            },
+            {
+              "id": "e60",
+              "name": "Скручивания на пресс",
+              "muscleGroup": "Пресс",
+              "defaultSets": 2,
+              "defaultReps": 50
+            }
+          ]
+        }
+      ],
+      "personalRecords": {},
+      "customExercises": []
+    }
+  },
+  "codeToUserId": {
+    "IT-2737": "1794336636021-vmrj5ew"
+  }
+}

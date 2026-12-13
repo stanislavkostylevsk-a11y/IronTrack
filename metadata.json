@@ -1,0 +1,6 @@
+{
+  "name": "IronTrack Pro - Тренировки и Прогресс",
+  "description": "Мобильный трекер тренировок с 4-недельной программой, расчетом весов по 1ПМ, таймером отдыха и аналитикой.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

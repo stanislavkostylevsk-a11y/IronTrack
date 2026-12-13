@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <linearGradient id="grad512" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f97316"/>
+      <stop offset="100%" stop-color="#ea580c"/>
+    </linearGradient>
+    <linearGradient id="bg512" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0f172a"/>
+      <stop offset="100%" stop-color="#020617"/>
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" rx="112" fill="url(#bg512)"/>
+  <rect x="4" y="4" width="504" height="504" rx="108" fill="none" stroke="#f97316" stroke-opacity="0.3" stroke-width="4"/>
+  <!-- Barbell Graphic -->
+  <g transform="translate(256, 256) scale(2.6)">
+    <!-- Bar -->
+    <rect x="-65" y="-5" width="130" height="10" rx="3" fill="#94a3b8"/>
+    <!-- Center knurling rings -->
+    <rect x="-25" y="-6" width="50" height="12" rx="2" fill="#cbd5e1" stroke="#64748b" stroke-width="1"/>
+    <!-- Inner collars -->
+    <rect x="-42" y="-12" width="6" height="24" rx="2" fill="#e2e8f0"/>
+    <rect x="36" y="-12" width="6" height="24" rx="2" fill="#e2e8f0"/>
+    <!-- Large 25kg Plates -->
+    <rect x="-56" y="-32" width="10" height="64" rx="3" fill="url(#grad512)"/>
+    <rect x="46" y="-32" width="10" height="64" rx="3" fill="url(#grad512)"/>
+    <!-- Outer 20kg Plates -->
+    <rect x="-68" y="-26" width="8" height="52" rx="3" fill="#f97316" opacity="0.9"/>
+    <rect x="60" y="-26" width="8" height="52" rx="3" fill="#f97316" opacity="0.9"/>
+    <!-- End caps -->
+    <circle cx="-72" cy="0" r="4" fill="#64748b"/>
+    <circle cx="72" cy="0" r="4" fill="#64748b"/>
+  </g>
+</svg>
